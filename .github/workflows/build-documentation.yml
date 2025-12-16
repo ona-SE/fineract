@@ -26,7 +26,7 @@ jobs:
       - name: Congfigure vega-cli
         run: npm i -g vega-cli --unsafe
       - name: Validate Gradle wrapper
-        uses: gradle/actions/wrapper-validation@v5
+        uses: gradle/actions/wrapper-validation@612dd05f89ee058bebdfa61e9263939766404537 # v5
       - name: Install additional software
         run: |
             sudo apt-get update
